@@ -3,7 +3,7 @@
 > A curated index of open-source music apps, ad-free/privacy-focused clients, streaming services, and audio tools — compiled from Neko’s Index.
 
 [![Live: Neko’s Index](https://img.shields.io/badge/Neko%27s%20Index-Live-00c7b7?logo=netlify)](https://n3k0s-index.netlify.app/)
-[![Mirror: GitHub Pages](https://img.shields.io/badge/Mirror-GitHub%20Pages-3b82f6?logo=github)](https://neko-s-index.github.io/Nekos-Index/)
+[![Mirror: GitHub Pages](https://img.shields.io/badge/Mirror-GitHub%20Pages-3b82f6?logo=github)](https://nekomo-app.github.io/Nekos-Index/)
 
 ---
 
@@ -124,3 +124,7 @@ Always download software from official sources and scan unknown files with [Viru
 ## DMCA
 
 Neko’s Index does not host, store, or distribute any copyrighted material. We are an index of publicly available links, open-source projects, and third-party resources. If you believe a link here infringes your copyright, please contact the linked service directly. For a formal notice, see the DMCA policy in the main Neko’s Index legal repository.
+
+---
+
+*Neko's Index and its associated repositories are owned, operated, and maintained by [Nekosphere](https://github.com/Nekomo-App).*
