@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Music-Resources](https://github.com/Nekomo-App/Music-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Neko’s Music Resources
 
 > A curated index of open-source music apps, ad-free/privacy-focused clients, streaming services, and audio tools — compiled from Neko’s Index.
